@@ -159,6 +159,110 @@ html, body {
     color: #64748b;
     padding: 16px 12px 32px 12px;
 }
+.ai-stock-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 14px 0;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+.ai-stock-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #f1f5f9;
+}
+.ai-stock-title {
+    font-size: 16.5px;
+    font-weight: 700;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.ai-stock-ticker {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1d4ed8;
+    background: #eff6ff;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.ai-stock-price {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #334155;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.ai-stock-price .ai-pill-pos {
+    color: #047857;
+    background: #ecfdf5;
+    padding: 2px 7px;
+    border-radius: 999px;
+    margin-left: 4px;
+}
+.ai-stock-price .ai-pill-neg {
+    color: #be123c;
+    background: #fff1f2;
+    padding: 2px 7px;
+    border-radius: 999px;
+    margin-left: 4px;
+}
+.ai-stock-theme {
+    display: inline-block;
+    font-size: 12.5px;
+    color: #475569;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 3px 9px;
+    margin-bottom: 10px;
+}
+.ai-stock-block {
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-top: 8px;
+    font-size: 14.5px;
+    line-height: 1.7;
+}
+.ai-stock-block-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+.ai-stock-block.clue {
+    background: #f8fafc;
+    border-left: 3px solid #64748b;
+    color: #334155;
+}
+.ai-stock-block.clue .ai-stock-block-label {
+    color: #334155;
+}
+.ai-stock-block.pro {
+    background: #f0fdf4;
+    border-left: 3px solid #10b981;
+    color: #14532d;
+}
+.ai-stock-block.pro .ai-stock-block-label {
+    color: #047857;
+}
+.ai-stock-block.con {
+    background: #fff1f2;
+    border-left: 3px solid #f43f5e;
+    color: #881337;
+}
+.ai-stock-block.con .ai-stock-block-label {
+    color: #be123c;
+}
 @media (max-width: 640px) {
     .site-main {
         margin: 10px auto 28px auto;
@@ -176,6 +280,17 @@ html, body {
     }
     .episode-card {
         padding: 14px;
+    }
+    .ai-stock-card {
+        padding: 12px;
+        margin: 12px 0;
+    }
+    .ai-stock-title {
+        font-size: 15.5px;
+    }
+    .ai-stock-block {
+        font-size: 14px;
+        padding: 9px 10px;
     }
 }
 </style>

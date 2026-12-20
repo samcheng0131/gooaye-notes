@@ -159,6 +159,110 @@ html, body {
     color: #64748b;
     padding: 16px 12px 32px 12px;
 }
+.ai-stock-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 14px 0;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+.ai-stock-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #f1f5f9;
+}
+.ai-stock-title {
+    font-size: 16.5px;
+    font-weight: 700;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.ai-stock-ticker {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1d4ed8;
+    background: #eff6ff;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.ai-stock-price {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #334155;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.ai-stock-price .ai-pill-pos {
+    color: #047857;
+    background: #ecfdf5;
+    padding: 2px 7px;
+    border-radius: 999px;
+    margin-left: 4px;
+}
+.ai-stock-price .ai-pill-neg {
+    color: #be123c;
+    background: #fff1f2;
+    padding: 2px 7px;
+    border-radius: 999px;
+    margin-left: 4px;
+}
+.ai-stock-theme {
+    display: inline-block;
+    font-size: 12.5px;
+    color: #475569;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 3px 9px;
+    margin-bottom: 10px;
+}
+.ai-stock-block {
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-top: 8px;
+    font-size: 14.5px;
+    line-height: 1.7;
+}
+.ai-stock-block-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+.ai-stock-block.clue {
+    background: #f8fafc;
+    border-left: 3px solid #64748b;
+    color: #334155;
+}
+.ai-stock-block.clue .ai-stock-block-label {
+    color: #334155;
+}
+.ai-stock-block.pro {
+    background: #f0fdf4;
+    border-left: 3px solid #10b981;
+    color: #14532d;
+}
+.ai-stock-block.pro .ai-stock-block-label {
+    color: #047857;
+}
+.ai-stock-block.con {
+    background: #fff1f2;
+    border-left: 3px solid #f43f5e;
+    color: #881337;
+}
+.ai-stock-block.con .ai-stock-block-label {
+    color: #be123c;
+}
 @media (max-width: 640px) {
     .site-main {
         margin: 10px auto 28px auto;
@@ -176,6 +280,17 @@ html, body {
     }
     .episode-card {
         padding: 14px;
+    }
+    .ai-stock-card {
+        padding: 12px;
+        margin: 12px 0;
+    }
+    .ai-stock-title {
+        font-size: 15.5px;
+    }
+    .ai-stock-block {
+        font-size: 14px;
+        padding: 9px 10px;
     }
 }
 </style>
@@ -428,67 +543,15 @@ html, body {
 <li><strong>AI 應用落地、機器人與鏟子經濟</strong> <code>[32:18]</code>（中性觀察）：市場資金逐漸從純題材炒作轉向「用鏟子」的基建階段（如軟體、自動化與機器人硬體）。機器人族群提前在盤面表態，但需注意中國供應鏈捲入傾銷與實際營收兌現的期程。</li>
 </ul>
 <h3 class="ai-sec-opp">3. 【台股受惠／關注標的推演（正反面證據）】</h3>
-<ul>
-<li><strong>聯發科（2454.TW）</strong>｜最新收盤價：3630.0（+0.55%）｜對應主題：資安升級與 PQC（後量子密碼）換機潮</li>
-<li><strong>符合節目線索</strong>：網通與高階晶片平台需具備硬體級資安防護與架構升級能力。</li>
-<li><strong>✅ 正面證據</strong>：受惠於高階晶片需求強勁及台股整體氣勢，近期股價隨權值股走揚，外資與法人在部分交易日呈現買超 （近期新聞：台股重返3萬9！台積電衝上2160元 聯發科、日月光走強4%）。</li>
-<li>
-<p><strong>⚠️ 反面證據與風險</strong>：短線漲幅較大後偶見法人調節與賣超（如外資曾單日出現較大調節），面臨高檔獲利了結壓力 （近期新聞：2454 聯發科 - 台股大漲3.80%，外資卻賣超146.7 億？）。</p>
-</li>
-<li>
-<p><strong>智邦（2345.TW）</strong>｜最新收盤價：1840.0（+0.55%）｜對應主題：資安升級與 PQC（後量子密碼）換機潮</p>
-</li>
-<li><strong>符合節目線索</strong>：企業端與高階 Switch 網通設備受惠於基礎建設與防護換機需求。</li>
-<li><strong>✅ 正面證據</strong>：營收表現穩健，盤面多次在網通族群點火時帶頭強彈，備受投信與法人關注 （近期新聞：【即時新聞】智邦(2345)強彈逾8%帶頭衝，這「4檔網通概念股」買盤全面點火！）。</li>
-<li>
-<p><strong>⚠️ 反面證據與風險</strong>：高價網通股對總體經濟與資金輪動極為敏感，若大盤成交量縮或面臨年線反壓，高檔震盪幅度通常劇烈。</p>
-</li>
-<li>
-<p><strong>廣達（2382.TW）</strong>｜最新收盤價：281.0（+3.88%）｜對應主題：AI 應用落地、機器人與鏟子經濟</p>
-</li>
-<li><strong>符合節目線索</strong>：AI 伺服器與機器人/自動化硬體供應鏈的重要實質受惠者。</li>
-<li><strong>✅ 正面證據</strong>：受惠於 AI 伺服器實質出貨與大型權值股帶頭上攻，成交量放大且獲法人資金點火 （近期新聞：台積電、鴻海、廣達帶頭衝！「AI股漲多跌少」研華攻上700元、健策大漲8% 技嘉逆勢大崩7%）。</li>
-<li>
-<p><strong>⚠️ 反面證據與風險</strong>：硬體代工廠毛利率易受零組件成本及產能競爭影響，且盤面熱度高時追高需防範短線獲利回吐賣壓。</p>
-</li>
-<li>
-<p><strong>英業達（2356.TW）</strong>｜最新收盤價：41.3（+2.48%）｜對應主題：AI 應用落地、機器人與鏟子經濟</p>
-</li>
-<li><strong>符合節目線索</strong>：伺服器與邊緣運算硬體製造商，具備彈性製造優勢。</li>
-<li><strong>✅ 正面證據</strong>：在整體伺服器族群中具備位階相對親民的優勢，盤面抗跌並跟隨主流反彈。</li>
-<li><strong>⚠️ 反面證據與風險</strong>：相較於一線 AI 伺服器龍頭，其高毛利 AI 營收佔比拉升速度仍需持續檢視，市場波動時易受短線資金移轉影響。</li>
-</ul>
+<div class="ai-stock-card"><div class="ai-stock-head"><div class="ai-stock-title">聯發科<span class="ai-stock-ticker">2454.TW</span></div><div class="ai-stock-price">3630.0<span class="ai-pill-pos">+0.55%</span></div></div><div class="ai-stock-theme">📌 資安升級與 PQC（後量子密碼）換機潮</div><div class="ai-stock-block clue"><span class="ai-stock-block-label">🔍 符合節目線索</span><div>網通與高階晶片平台需具備硬體級資安防護與架構升級能力。</div></div><div class="ai-stock-block pro"><span class="ai-stock-block-label">✅ 正面證據</span><div>受惠於高階晶片需求強勁及台股整體氣勢，近期股價隨權值股走揚，外資與法人在部分交易日呈現買超 （近期新聞：台股重返3萬9！台積電衝上2160元 聯發科、日月光走強4%）。</div></div><div class="ai-stock-block con"><span class="ai-stock-block-label">⚠️ 反面證據與風險</span><div>短線漲幅較大後偶見法人調節與賣超（如外資曾單日出現較大調節），面臨高檔獲利了結壓力 （近期新聞：2454 聯發科 - 台股大漲3.80%，外資卻賣超146.7 億？）。</div></div></div>
+<div class="ai-stock-card"><div class="ai-stock-head"><div class="ai-stock-title">智邦<span class="ai-stock-ticker">2345.TW</span></div><div class="ai-stock-price">1840.0<span class="ai-pill-pos">+0.55%</span></div></div><div class="ai-stock-theme">📌 資安升級與 PQC（後量子密碼）換機潮</div><div class="ai-stock-block clue"><span class="ai-stock-block-label">🔍 符合節目線索</span><div>企業端與高階 Switch 網通設備受惠於基礎建設與防護換機需求。</div></div><div class="ai-stock-block pro"><span class="ai-stock-block-label">✅ 正面證據</span><div>營收表現穩健，盤面多次在網通族群點火時帶頭強彈，備受投信與法人關注 （近期新聞：【即時新聞】智邦(2345)強彈逾8%帶頭衝，這「4檔網通概念股」買盤全面點火！）。</div></div><div class="ai-stock-block con"><span class="ai-stock-block-label">⚠️ 反面證據與風險</span><div>高價網通股對總體經濟與資金輪動極為敏感，若大盤成交量縮或面臨年線反壓，高檔震盪幅度通常劇烈。</div></div></div>
+<div class="ai-stock-card"><div class="ai-stock-head"><div class="ai-stock-title">廣達<span class="ai-stock-ticker">2382.TW</span></div><div class="ai-stock-price">281.0<span class="ai-pill-pos">+3.88%</span></div></div><div class="ai-stock-theme">📌 AI 應用落地、機器人與鏟子經濟</div><div class="ai-stock-block clue"><span class="ai-stock-block-label">🔍 符合節目線索</span><div>AI 伺服器與機器人/自動化硬體供應鏈的重要實質受惠者。</div></div><div class="ai-stock-block pro"><span class="ai-stock-block-label">✅ 正面證據</span><div>受惠於 AI 伺服器實質出貨與大型權值股帶頭上攻，成交量放大且獲法人資金點火 （近期新聞：台積電、鴻海、廣達帶頭衝！「AI股漲多跌少」研華攻上700元、健策大漲8% 技嘉逆勢大崩7%）。</div></div><div class="ai-stock-block con"><span class="ai-stock-block-label">⚠️ 反面證據與風險</span><div>硬體代工廠毛利率易受零組件成本及產能競爭影響，且盤面熱度高時追高需防範短線獲利回吐賣壓。</div></div></div>
+<div class="ai-stock-card"><div class="ai-stock-head"><div class="ai-stock-title">英業達<span class="ai-stock-ticker">2356.TW</span></div><div class="ai-stock-price">41.3<span class="ai-pill-pos">+2.48%</span></div></div><div class="ai-stock-theme">📌 AI 應用落地、機器人與鏟子經濟</div><div class="ai-stock-block clue"><span class="ai-stock-block-label">🔍 符合節目線索</span><div>伺服器與邊緣運算硬體製造商，具備彈性製造優勢。</div></div><div class="ai-stock-block pro"><span class="ai-stock-block-label">✅ 正面證據</span><div>在整體伺服器族群中具備位階相對親民的優勢，盤面抗跌並跟隨主流反彈。</div></div><div class="ai-stock-block con"><span class="ai-stock-block-label">⚠️ 反面證據與風險</span><div>相較於一線 AI 伺服器龍頭，其高毛利 AI 營收佔比拉升速度仍需持續檢視，市場波動時易受短線資金移轉影響。</div></div></div>
 <h3 class="ai-sec-macro">4. 【美股受惠／關注標的推演（正反面證據）】</h3>
-<ul>
-<li><strong>CrowdStrike（CRWD）</strong>｜最新收盤價：255.14（+5.82%）｜對應主題：資安升級與 PQC（後量子密碼）換機潮</li>
-<li><strong>符合節目線索</strong>：端點資安與一站式防禦需求擴大的直接受惠者。</li>
-<li><strong>✅ 正面證據</strong>：受惠於企業端對於資安防禦升級的剛性需求，成交量擴增且股價表現強勢。</li>
-<li>
-<p><strong>⚠️ 反面證據與風險</strong>：過去曾因重大軟體更新事件引發市場對其系統穩定性與潛在訴訟風險的擔憂，且知名空頭（如 Michael Burry）曾對其進行部位佈局，估值與市場雜音較多 （近期新聞：Michael Burry Is Shorting CrowdStrike. How to Play CRWD Stock From Here.）。</p>
-</li>
-<li>
-<p><strong>Palo Alto Networks（PANW）</strong>｜最新收盤價：487.45（+4.61%）｜對應主題：資安升級與 PQC（後量子密碼）換機潮</p>
-</li>
-<li><strong>符合節目線索</strong>：提供企業端完整資安防護圈與統包解決方案的領導廠商。</li>
-<li><strong>✅ 正面證據</strong>：受惠於資安族群整體買氣升溫，股價創下歷史新高紀錄 （近期新聞：Palo Alto Networks Stock Hits Record High As Cybersecurity Rally Accelerates）。</li>
-<li>
-<p><strong>⚠️ 反面證據與風險</strong>：隨著股價頻創高點，市場對其高本益比與平台化策略的轉換執行力要求極高，稍有不達預期便容易引發多殺多。</p>
-</li>
-<li>
-<p><strong>Palantir（PLTR）</strong>｜最新收盤價：204.26（+4.86%）｜對應主題：AI 應用落地、機器人與鏟子經濟</p>
-</li>
-<li><strong>符合節目線索</strong>：將 AI Token 快速轉化為企業營收與大型數據分析的軟體代表。</li>
-<li><strong>✅ 正面證據</strong>：商業與政府客戶將 AI 落地變現的實績獲得市場認可，帶動股價強勢突破 （近期新聞：Is Palantir Headed For Another Massive Inning As Stock Breaks Out?）。</li>
-<li>
-<p><strong>⚠️ 反面證據與風險</strong>：估值長期處於極高水準（P/E 偏高），一旦未來營收增速出現微幅放緩，股價修正的潛在空間相當巨大。</p>
-</li>
-<li>
-<p><strong>AppLovin（APP）</strong>｜最新收盤價：491.71（+9.25%）｜對應主題：AI 應用落地、機器人與鏟子經濟</p>
-</li>
-<li><strong>符合節目線索</strong>：美股軟體與應用端商業化變現能力強勁的代表。</li>
-<li><strong>✅ 正面證據</strong>：受惠於強勁的自由現金流能力與華爾街投行（如摩根大通）的上調評等，帶動強勢反彈與連漲走勢 （近期新聞：AppLovin Stock Adds To Rebound Rally After JPMorgan Upgrade）。</li>
-<li><strong>⚠️ 反面證據與風險</strong>：屬於波動度極大的高成長軟體股，漲勢雖猛但若大盤情緒反轉，回檔速度與幅度往往高於大盤平均。</li>
-</ul>
+<div class="ai-stock-card"><div class="ai-stock-head"><div class="ai-stock-title">CrowdStrike<span class="ai-stock-ticker">CRWD</span></div><div class="ai-stock-price">255.14<span class="ai-pill-pos">+5.82%</span></div></div><div class="ai-stock-theme">📌 資安升級與 PQC（後量子密碼）換機潮</div><div class="ai-stock-block clue"><span class="ai-stock-block-label">🔍 符合節目線索</span><div>端點資安與一站式防禦需求擴大的直接受惠者。</div></div><div class="ai-stock-block pro"><span class="ai-stock-block-label">✅ 正面證據</span><div>受惠於企業端對於資安防禦升級的剛性需求，成交量擴增且股價表現強勢。</div></div><div class="ai-stock-block con"><span class="ai-stock-block-label">⚠️ 反面證據與風險</span><div>過去曾因重大軟體更新事件引發市場對其系統穩定性與潛在訴訟風險的擔憂，且知名空頭（如 Michael Burry）曾對其進行部位佈局，估值與市場雜音較多 （近期新聞：Michael Burry Is Shorting CrowdStrike. How to Play CRWD Stock From Here.）。</div></div></div>
+<div class="ai-stock-card"><div class="ai-stock-head"><div class="ai-stock-title">Palo Alto Networks<span class="ai-stock-ticker">PANW</span></div><div class="ai-stock-price">487.45<span class="ai-pill-pos">+4.61%</span></div></div><div class="ai-stock-theme">📌 資安升級與 PQC（後量子密碼）換機潮</div><div class="ai-stock-block clue"><span class="ai-stock-block-label">🔍 符合節目線索</span><div>提供企業端完整資安防護圈與統包解決方案的領導廠商。</div></div><div class="ai-stock-block pro"><span class="ai-stock-block-label">✅ 正面證據</span><div>受惠於資安族群整體買氣升溫，股價創下歷史新高紀錄 （近期新聞：Palo Alto Networks Stock Hits Record High As Cybersecurity Rally Accelerates）。</div></div><div class="ai-stock-block con"><span class="ai-stock-block-label">⚠️ 反面證據與風險</span><div>隨著股價頻創高點，市場對其高本益比與平台化策略的轉換執行力要求極高，稍有不達預期便容易引發多殺多。</div></div></div>
+<div class="ai-stock-card"><div class="ai-stock-head"><div class="ai-stock-title">Palantir<span class="ai-stock-ticker">PLTR</span></div><div class="ai-stock-price">204.26<span class="ai-pill-pos">+4.86%</span></div></div><div class="ai-stock-theme">📌 AI 應用落地、機器人與鏟子經濟</div><div class="ai-stock-block clue"><span class="ai-stock-block-label">🔍 符合節目線索</span><div>將 AI Token 快速轉化為企業營收與大型數據分析的軟體代表。</div></div><div class="ai-stock-block pro"><span class="ai-stock-block-label">✅ 正面證據</span><div>商業與政府客戶將 AI 落地變現的實績獲得市場認可，帶動股價強勢突破 （近期新聞：Is Palantir Headed For Another Massive Inning As Stock Breaks Out?）。</div></div><div class="ai-stock-block con"><span class="ai-stock-block-label">⚠️ 反面證據與風險</span><div>估值長期處於極高水準（P/E 偏高），一旦未來營收增速出現微幅放緩，股價修正的潛在空間相當巨大。</div></div></div>
+<div class="ai-stock-card"><div class="ai-stock-head"><div class="ai-stock-title">AppLovin<span class="ai-stock-ticker">APP</span></div><div class="ai-stock-price">491.71<span class="ai-pill-pos">+9.25%</span></div></div><div class="ai-stock-theme">📌 AI 應用落地、機器人與鏟子經濟</div><div class="ai-stock-block clue"><span class="ai-stock-block-label">🔍 符合節目線索</span><div>美股軟體與應用端商業化變現能力強勁的代表。</div></div><div class="ai-stock-block pro"><span class="ai-stock-block-label">✅ 正面證據</span><div>受惠於強勁的自由現金流能力與華爾街投行（如摩根大通）的上調評等，帶動強勢反彈與連漲走勢 （近期新聞：AppLovin Stock Adds To Rebound Rally After JPMorgan Upgrade）。</div></div><div class="ai-stock-block con"><span class="ai-stock-block-label">⚠️ 反面證據與風險</span><div>屬於波動度極大的高成長軟體股，漲勢雖猛但若大盤情緒反轉，回檔速度與幅度往往高於大盤平均。</div></div></div>
 <h3 class="ai-sec-risk">5. 【操作心法、風險提醒與 QA 精華】</h3>
 <ul>
 <li><strong>身體與投資的警訊處理</strong> <code>[03:41]</code>：發現苗頭不對（如跑步腳踝卡住、盤勢與部位邏輯不對）時，要學會果斷收手或停損，不要盲目硬扛。</li>
