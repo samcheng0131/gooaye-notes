@@ -1,5 +1,16 @@
 [
   {
+    "id": "briefing-2026-12-25",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-25",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-25",
+    "title": "[台美股晨間簡報] 2026-12-25 盤前重點與產業趨勢雷達",
+    "summary": "今日整體風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-25.html"
+  },
+  {
     "id": "briefing-2026-12-24",
     "category": "briefing",
     "badge": "晨間簡報",
