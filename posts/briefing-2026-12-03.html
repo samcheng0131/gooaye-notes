@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[台美股晨間簡報] 2026-12-03 盤前重點與產業趨勢雷達</title>
+  <style>
+:root {
+    color-scheme: light;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #f1f5f9;
+    color: #0f172a;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(15, 23, 42, 0.94);
+    backdrop-filter: blur(8px);
+    color: #f8fafc;
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+.site-header-inner {
+    max-width: 820px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.site-brand {
+    color: #f8fafc;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.02em;
+}
+.site-back {
+    color: #93c5fd;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.site-back:hover {
+    text-decoration: underline;
+}
+.site-main {
+    max-width: 820px;
+    margin: 18px auto 40px auto;
+    padding: 0 12px;
+}
+.post-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #f8fafc;
+    padding: 20px 22px;
+    border-radius: 14px 14px 0 0;
+}
+.post-hero.briefing-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #0f766e 100%);
+}
+.post-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.16);
+    color: #e0f2fe;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+}
+.post-hero h1 {
+    margin: 0;
+    font-size: 21px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+.post-card {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    overflow: hidden;
+}
+.post-card .ai-briefing-post {
+    border-radius: 0 0 14px 14px;
+    max-width: 100%;
+}
+.index-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e40af 100%);
+    color: #f8fafc;
+    padding: 22px 20px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+}
+.index-hero h1 {
+    margin: 0 0 6px 0;
+    font-size: 22px;
+}
+.index-hero p {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.6;
+}
+.filter-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 2px;
+}
+.filter-tab {
+    appearance: none;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #334155;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 7px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+}
+.filter-tab:hover {
+    border-color: #2563eb;
+    color: #1d4ed8;
+}
+.filter-tab.active {
+    background: #0f172a;
+    border-color: #0f172a;
+    color: #ffffff;
+}
+.episode-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.episode-card {
+    display: block;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+    transition: transform 0.12s ease, border-color 0.12s ease;
+}
+.episode-card:hover {
+    border-color: #3b82f6;
+    transform: translateY(-1px);
+}
+.episode-card.hidden {
+    display: none;
+}
+.episode-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-size: 12.5px;
+    color: #64748b;
+}
+.episode-ep {
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 999px;
+}
+.episode-ep.cat-briefing {
+    background: #ecfdf5;
+    color: #047857;
+}
+.episode-title {
+    margin: 0 0 6px 0;
+    font-size: 16.5px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.45;
+}
+.episode-summary {
+    margin: 0;
+    font-size: 13.5px;
+    color: #475569;
+    line-height: 1.6;
+}
+.site-footer {
+    text-align: center;
+    font-size: 12.5px;
+    color: #64748b;
+    padding: 16px 12px 32px 12px;
+}
+/* Gooaye Stock Cards & Daily Briefing Insight Cards */
+.ai-stock-card,
+.ai-brief-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 12px 0;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+.ai-brief-card.macro {
+    background: #f8fbff;
+    border-color: #dbeafe;
+    border-left: 4px solid #2563eb;
+}
+.ai-brief-card.risk {
+    background: #fff8f8;
+    border-color: #ffe4e6;
+    border-left: 4px solid #e11d48;
+}
+.ai-brief-card.opp {
+    background: #f4fdf7;
+    border-color: #d1fae5;
+    border-left: 4px solid #059669;
+}
+.ai-brief-card.news {
+    background: #fffdf5;
+    border-color: #fef3c7;
+    border-left: 4px solid #d97706;
+}
+.ai-brief-card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+    line-height: 1.45;
+}
+.ai-brief-card-body {
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: #334155;
+}
+.ai-brief-card-body ul {
+    margin: 6px 0 0 0;
+    padding-left: 18px;
+}
+.ai-brief-card-body li {
+    margin-bottom: 6px;
+}
+.ai-inst-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 12px 0 20px 0;
+}
+.ai-inst-item {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+.ai-inst-name {
+    font-size: 12.5px;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+.ai-inst-val {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #0f172a;
+    font-variant-numeric: tabular-nums;
+}
+.ai-inst-val.pos {
+    color: #047857;
+}
+.ai-inst-val.neg {
+    color: #be123c;
+}
+.ai-stock-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #f1f5f9;
+}
+.ai-stock-title {
+    font-size: 16.5px;
+    font-weight: 700;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.ai-stock-ticker {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1d4ed8;
+    background: #eff6ff;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.ai-stock-price {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #334155;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.ai-stock-price .ai-pill-pos {
+    color: #047857;
+    background: #ecfdf5;
+    padding: 2px 7px;
+    border-radius: 999px;
+    margin-left: 4px;
+}
+.ai-stock-price .ai-pill-neg {
+    color: #be123c;
+    background: #fff1f2;
+    padding: 2px 7px;
+    border-radius: 999px;
+    margin-left: 4px;
+}
+.ai-stock-theme {
+    display: inline-block;
+    font-size: 12.5px;
+    color: #475569;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 3px 9px;
+    margin-bottom: 10px;
+}
+.ai-stock-block {
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-top: 8px;
+    font-size: 14.5px;
+    line-height: 1.7;
+}
+.ai-stock-block-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+.ai-stock-block.clue {
+    background: #f8fafc;
+    border-left: 3px solid #64748b;
+    color: #334155;
+}
+.ai-stock-block.clue .ai-stock-block-label {
+    color: #334155;
+}
+.ai-stock-block.pro {
+    background: #f0fdf4;
+    border-left: 3px solid #10b981;
+    color: #14532d;
+}
+.ai-stock-block.pro .ai-stock-block-label {
+    color: #047857;
+}
+.ai-stock-block.con {
+    background: #fff1f2;
+    border-left: 3px solid #f43f5e;
+    color: #881337;
+}
+.ai-stock-block.con .ai-stock-block-label {
+    color: #be123c;
+}
+@media (max-width: 640px) {
+    .site-main {
+        margin: 10px auto 28px auto;
+        padding: 0 8px;
+    }
+    .post-hero {
+        padding: 16px 14px;
+        border-radius: 12px 12px 0 0;
+    }
+    .post-hero h1 {
+        font-size: 18.5px;
+    }
+    .post-card {
+        border-radius: 12px;
+    }
+    .episode-card {
+        padding: 14px;
+    }
+    .ai-stock-card,
+    .ai-brief-card {
+        padding: 12px;
+        margin: 10px 0;
+    }
+    .ai-stock-title,
+    .ai-brief-card-title {
+        font-size: 15px;
+    }
+    .ai-stock-block,
+    .ai-brief-card-body {
+        font-size: 14px;
+    }
+    .ai-stock-block {
+        padding: 9px 10px;
+    }
+    .ai-inst-grid {
+        gap: 8px;
+    }
+    .ai-inst-item {
+        padding: 9px 10px;
+    }
+    .ai-inst-val {
+        font-size: 14.5px;
+    }
+}
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="../index.html">📊 AI 投資簡報 &amp; 股癌筆記</a>
+      <a class="site-back" href="../index.html">← 全部文章</a>
+    </div>
+  </header>
+  <main class="site-main">
+    <article class="post-card">
+      <div class="post-hero briefing-hero">
+        <span class="post-badge">☀️ 晨間簡報 · 2026-12-03</span>
+        <h1>[台美股晨間簡報] 2026-12-03 盤前重點與產業趨勢雷達</h1>
+      </div>
+      <style>
+.ai-briefing-post {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+    line-height: 1.8;
+    color: #1e293b;
+    background: #ffffff;
+    font-size: 16px;
+    letter-spacing: 0.015em;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 20px 22px;
+    border-radius: 14px;
+    box-sizing: border-box;
+    word-break: break-word;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+}
+.ai-briefing-post * {
+    box-sizing: border-box;
+}
+.ai-briefing-post p {
+    margin: 0 0 14px 0;
+}
+.ai-briefing-post strong {
+    color: #0f172a;
+    font-weight: 700;
+}
+.ai-briefing-post blockquote {
+    border-left: 4px solid #3b82f6;
+    background: #f0f7ff;
+    color: #1e3a8a;
+    padding: 12px 16px;
+    border-radius: 0 10px 10px 0;
+    margin: 0 0 22px 0;
+    font-size: 13.5px;
+    line-height: 1.65;
+}
+.ai-briefing-post blockquote p:last-child {
+    margin-bottom: 0;
+}
+.ai-briefing-post hr {
+    border: 0;
+    border-top: 1px dashed #cbd5e1;
+    margin: 24px 0;
+}
+.ai-briefing-post h2 {
+    color: #0f172a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin: 30px 0 16px 0;
+    font-size: 20px;
+    line-height: 1.4;
+}
+.ai-briefing-post h3 {
+    color: #0f172a;
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 10px 14px;
+    border-radius: 0 10px 10px 0;
+    margin: 24px 0 14px 0;
+    font-size: 17px;
+    line-height: 1.45;
+}
+.ai-briefing-post h3.ai-sec-macro {
+    border-left-color: #2563eb;
+    background: #eff6ff;
+    color: #1e3a8a;
+}
+.ai-briefing-post h3.ai-sec-risk {
+    border-left-color: #e11d48;
+    background: #fff1f2;
+    color: #881337;
+}
+.ai-briefing-post h3.ai-sec-opp {
+    border-left-color: #059669;
+    background: #ecfdf5;
+    color: #064e3b;
+}
+.ai-briefing-post h3.ai-sec-news {
+    border-left-color: #d97706;
+    background: #fffbeb;
+    color: #78350f;
+}
+.ai-briefing-post h4 {
+    color: #0f172a;
+    background: #f1f5f9;
+    padding: 8px 12px;
+    border-left: 4px solid #0ea5e9;
+    border-radius: 0 8px 8px 0;
+    margin: 18px 0 10px 0;
+    font-size: 15.5px;
+}
+.ai-briefing-post ul {
+    padding-left: 20px;
+    margin: 0 0 16px 0;
+}
+.ai-briefing-post ul ul {
+    padding-left: 18px;
+    margin: 8px 0 6px 0;
+}
+.ai-briefing-post li {
+    margin-bottom: 10px;
+}
+.ai-briefing-post li:last-child {
+    margin-bottom: 0;
+}
+.ai-briefing-post a {
+    color: #2563eb;
+    text-decoration: underline;
+    text-decoration-color: rgba(37, 99, 235, 0.35);
+    text-underline-offset: 3px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+.ai-briefing-post a:hover {
+    text-decoration-color: #2563eb;
+}
+.ai-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 12px 0 22px 0;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    background: #ffffff;
+}
+.ai-briefing-post table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 520px;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+}
+.ai-briefing-post th {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-weight: 600;
+    padding: 10px 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+.ai-briefing-post td {
+    border-top: 1px solid #e2e8f0;
+    padding: 9px 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+.ai-briefing-post td:nth-child(2) {
+    white-space: normal;
+    min-width: 110px;
+}
+.ai-briefing-post tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+.ai-chg-pos {
+    color: #047857;
+    background-color: #ecfdf5 !important;
+    font-weight: 700;
+}
+.ai-chg-neg {
+    color: #be123c;
+    background-color: #fff1f2 !important;
+    font-weight: 700;
+}
+.ai-scroll-hint {
+    display: none;
+    font-size: 12px;
+    color: #64748b;
+    text-align: right;
+    margin: -4px 2px 6px 0;
+}
+@media (max-width: 640px) {
+    .ai-briefing-post {
+        font-size: 15.5px;
+        line-height: 1.78;
+        padding: 12px 10px;
+        border-radius: 0;
+    }
+    .ai-briefing-post blockquote {
+        padding: 10px 12px;
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+    .ai-briefing-post h2 {
+        font-size: 18px;
+        margin: 24px 0 12px 0;
+    }
+    .ai-briefing-post h3 {
+        font-size: 16px;
+        padding: 9px 12px;
+        margin: 20px 0 12px 0;
+    }
+    .ai-briefing-post ul {
+        padding-left: 16px;
+    }
+    .ai-briefing-post ul ul {
+        padding-left: 14px;
+    }
+    .ai-briefing-post li {
+        margin-bottom: 10px;
+    }
+    .ai-scroll-hint {
+        display: block;
+    }
+    .ai-table-wrap {
+        margin: 6px 0 20px 0;
+        border-radius: 8px;
+    }
+    .ai-briefing-post table {
+        min-width: 440px;
+        font-size: 13px;
+    }
+    .ai-briefing-post th,
+    .ai-briefing-post td {
+        padding: 8px 8px;
+    }
+}
+</style>
+<div class="ai-briefing-post">
+<blockquote>
+<p>本報告由本地 AI 投研系統自動產出，僅供研究與風險提示參考，請務必自行核對原始來源並保留最終決策權。</p>
+</blockquote>
+<h3 class="ai-sec-macro">【大盤體檢與黑天鵝燈號】</h3>
+<div class="ai-brief-card macro"><div class="ai-brief-card-title">今日整體風險評估</div><div class="ai-brief-card-body">🟡警戒</div></div>
+<div class="ai-brief-card macro"><div class="ai-brief-card-title">核心數據表現</div></div>
+<div class="ai-brief-card macro"><div class="ai-brief-card-title">VIX 恐慌指數</div><div class="ai-brief-card-body">20.53（+11.70%），恐慌情緒顯著升溫，顯示市場對潛在黑天鵝事件的防禦心態提高。</div></div>
+<div class="ai-brief-card macro"><div class="ai-brief-card-title">美債與匯率</div><div class="ai-brief-card-body">美國 10 年期公債殖利率報 5.03%（-0.83%），維持在 5% 的高檔水位；美元指數（DXY）微揚至 105.03（+0.18%），美元兌新台幣匯率收在 32.95。</div></div>
+<div class="ai-brief-card macro"><div class="ai-brief-card-title">避險資產</div><div class="ai-brief-card-body">黃金期貨強勢大漲 2.75% 至 3,780.80 美元，反映資金明顯流入避險；WTI 原油期貨則下跌 2.00% 至 85.25 美元。</div></div>
+<div class="ai-brief-card macro"><div class="ai-brief-card-title">美股盤後與台股連動</div><div class="ai-brief-card-body">Nasdaq 下跌 0.45%、費城半導體重挫 2.59%，道瓊則逆勢收漲 0.63%。費半的走弱與科技股壓力將對今日台股電子權值股形成牽制，但台股先前展現強韌抗跌力道（加權指數昨收 42,043 點，+1.92%），短線聚焦權值股能否在高檔守穩，並防範國際科技利空造成的盤中震盪。</div></div>
+<hr />
+<h3 class="ai-sec-risk">【避雷預警：應該避開的利空與風險】</h3>
+<ol>
+<li><strong>量子運算與 AI 對傳統密碼學的「量子威脅」</strong></li>
+<li><strong>風險說明</strong>：美科技巨頭與國家安全局（NSA）發出嚴厲警告，指出量子運算與 AI 的結合將對現行密碼學體系構成潛在威脅，直接引發加密貨幣重挫，並對傳統資安防護基礎設施帶來大洗牌壓力。</li>
+<li><strong>影響標的</strong>：<code>BTC-USD</code>、<code>COIN</code>、<code>CRWD</code>、<code>MSFT</code></li>
+<li><strong><a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">來源</a></strong></li>
+<li><strong>地緣政治升級與半導體出口管制擴大</strong></li>
+<li><strong>風險說明</strong>：輝達（Nvidia）晶片遭指控被用於訓練威脅美國的衛星 AI，疊加俄烏衝突升級與外交官撤離呼籲，加劇地緣政治風險，恐促使美國對半導體及 AI 應用祭出更嚴格的出口審查與科技封鎖。</li>
+<li><strong>影響標的</strong>：<code>NVDA</code>、<code>LMT</code>、<code>RTX</code></li>
+<li><strong><a href="https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html">來源</a></strong></li>
+<li><strong>防禦與減碼思考</strong>：在量子安全標準確立前，應降低對不具備「抗量子密碼」能力的投機性加密資產曝險；同時檢視半導體與 AI 持股的合規性，避開營收過度集中於高風險地緣政治區、易受出口管制打擊的次級供應商。</li>
+</ol>
+<hr />
+<h3 class="ai-sec-opp">【賺錢機會：正在升溫的順風產業】</h3>
+<div class="ai-brief-card risk"><div class="ai-brief-card-title">產業方向</div><div class="ai-brief-card-body"><strong>AI基建 / 人形機器人（AI Infrastructure &amp; Humanoid Robotics）</strong></div></div>
+<div class="ai-brief-card risk"><div class="ai-brief-card-title">成長催化劑</div><div class="ai-brief-card-body">高達 79% 的全球 CEO 將 AI 列為投資首選，產業焦點正快速從純軟體大模型，推進至「人形機器人量產潮」。台灣供應鏈憑藉半導體與 ICT 產業優勢，正切入關鍵模組與系統整合商機。</div></div>
+<div class="ai-brief-card risk"><div class="ai-brief-card-title">受惠邏輯</div><div class="ai-brief-card-body">機器人步入商業化量產元年，上游高效能運算晶片、精密傳動元件、感測器及先進封裝與代工需求迎來爆發式成長。</div></div>
+<div class="ai-brief-card risk"><div class="ai-brief-card-title">對應標的</div><div class="ai-brief-card-body"><code>NVDA</code>、<code>TSM</code>、<code>2308</code>（台達電等台系 ICT/零組件供應鏈）。</div></div>
+<div class="ai-brief-card risk"><div class="ai-brief-card-body"><strong><a href="https://tw.stock.yahoo.com/news/79-ceo%E5%B0%87ai%E5%88%97%E6%8A%95%E8%B3%87%E9%A6%96%E9%81%B8-%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%BF%8E%E9%87%8F%E7%94%A2%E6%BD%AE-kpmg%E6%9B%9D%E5%8F%B0%E7%81%A32%E5%A4%A7%E7%AA%81%E5%9C%8D%E9%97%9C%E9%8D%B5-131203123.html">來源</a></strong></div></div>
+<div class="ai-brief-card risk"><div class="ai-brief-card-title">風險平衡</div><div class="ai-brief-card-body">若總體經濟轉差導致企業資本支出（CapEx）縮減，或機器人商業化落地速度不如預期、成本降幅過慢，可能引發本益比修正，建議聚焦具備實質量產能力的產業龍頭。</div></div>
+<hr />
+<h3 class="ai-sec-news">【今日重大事件摘要】</h3>
+<div class="ai-brief-card news"><div class="ai-brief-card-title">美科技巨頭與 NSA 警告量子運算與 AI 對密碼學威脅</div><div class="ai-brief-card-body">引發加密貨幣重挫與資安基礎設施恐慌。 <a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">來源</a></div></div>
+<div class="ai-brief-card news"><div class="ai-brief-card-title">輝達晶片涉衛星 AI 訓練爭端與地緣政治升級</div><div class="ai-brief-card-body">加劇美對高階半導體及 AI 應用的出口管制風險。 <a href="https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html">來源</a></div></div>
+<div class="ai-brief-card news"><div class="ai-brief-card-title">全球 79% CEO 聚焦 AI 投資與人形機器人量產潮</div><div class="ai-brief-card-body">推動台灣半導體與 ICT 供應鏈切入關鍵模組商機。 <a href="https://tw.stock.yahoo.com/news/79-ceo%E5%B0%87ai%E5%88%97%E6%8A%95%E8%B3%87%E9%A6%96%E9%81%B8-%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%BF%8E%E9%87%8F%E7%94%A2%E6%BD%AE-kpmg%E6%9B%9D%E5%8F%B0%E7%81%A32%E5%A4%A7%E7%AA%81%E5%9C%8D%E9%97%9C%E9%8D%B5-131203123.html">來源</a></div></div>
+<hr />
+<h2>附錄：盤面報價與法人籌碼一覽</h2>
+<h3>美股大盤指數</h3>
+<div class="ai-scroll-hint">↔ 左右滑動查看完整報價</div><div class="ai-table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">代號</th>
+<th style="text-align: left;">名稱</th>
+<th style="text-align: right;">收盤價</th>
+<th style="text-align: right;">漲跌幅</th>
+<th style="text-align: right;">量能比(vs 20日均)</th>
+<th style="text-align: left;">交易日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">^IXIC</td>
+<td style="text-align: left;">Nasdaq 綜合指數</td>
+<td style="text-align: right;">24,689.01</td>
+<td style="text-align: right;" class="ai-chg-neg">-0.45%</td>
+<td style="text-align: right;">0.84x</td>
+<td style="text-align: left;">2026-12-02</td>
+</tr>
+<tr>
+<td style="text-align: left;">^DJI</td>
+<td style="text-align: left;">道瓊工業指數</td>
+<td style="text-align: right;">51,257.32</td>
+<td style="text-align: right;" class="ai-chg-pos">+0.63%</td>
+<td style="text-align: right;">0.73x</td>
+<td style="text-align: left;">2026-12-02</td>
+</tr>
+<tr>
+<td style="text-align: left;">^SOX</td>
+<td style="text-align: left;">費城半導體 (SOX)</td>
+<td style="text-align: right;">9,626.80</td>
+<td style="text-align: right;" class="ai-chg-neg">-2.59%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: left;">2026-12-02</td>
+</tr>
+</tbody>
+</table></div>
+<h3>系統性風險與避險指標（VIX / 美債 / 美元 / 黃金 / 原油 / 高收債）</h3>
+<div class="ai-scroll-hint">↔ 左右滑動查看完整報價</div><div class="ai-table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">代號</th>
+<th style="text-align: left;">名稱</th>
+<th style="text-align: right;">收盤價</th>
+<th style="text-align: right;">漲跌幅</th>
+<th style="text-align: right;">量能比(vs 20日均)</th>
+<th style="text-align: left;">交易日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">^VIX</td>
+<td style="text-align: left;">VIX 恐慌指數</td>
+<td style="text-align: right;">20.53</td>
+<td style="text-align: right;" class="ai-chg-pos">+11.70%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+<tr>
+<td style="text-align: left;">^TNX</td>
+<td style="text-align: left;">美國10年期公債殖利率</td>
+<td style="text-align: right;">5.03</td>
+<td style="text-align: right;" class="ai-chg-neg">-0.83%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+<tr>
+<td style="text-align: left;">DX-Y.NYB</td>
+<td style="text-align: left;">美元指數 (DXY)</td>
+<td style="text-align: right;">105.03</td>
+<td style="text-align: right;" class="ai-chg-pos">+0.18%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+<tr>
+<td style="text-align: left;">GC=F</td>
+<td style="text-align: left;">黃金期貨 (避險指標)</td>
+<td style="text-align: right;">3,780.80</td>
+<td style="text-align: right;" class="ai-chg-pos">+2.75%</td>
+<td style="text-align: right;">0.72x</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+<tr>
+<td style="text-align: left;">CL=F</td>
+<td style="text-align: left;">WTI 原油期貨 (通膨/地緣)</td>
+<td style="text-align: right;">85.25</td>
+<td style="text-align: right;" class="ai-chg-neg">-2.00%</td>
+<td style="text-align: right;">0.22x</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+<tr>
+<td style="text-align: left;">HYG</td>
+<td style="text-align: left;">高收益債 ETF (信用風險)</td>
+<td style="text-align: right;">76.33</td>
+<td style="text-align: right;" class="ai-chg-pos">+0.12%</td>
+<td style="text-align: right;">0.82x</td>
+<td style="text-align: left;">2026-12-02</td>
+</tr>
+</tbody>
+</table></div>
+<h3>台股大盤指數</h3>
+<div class="ai-scroll-hint">↔ 左右滑動查看完整報價</div><div class="ai-table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">代號</th>
+<th style="text-align: left;">名稱</th>
+<th style="text-align: right;">收盤價</th>
+<th style="text-align: right;">漲跌幅</th>
+<th style="text-align: right;">量能比(vs 20日均)</th>
+<th style="text-align: left;">交易日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">^TWII</td>
+<td style="text-align: left;">台灣加權指數</td>
+<td style="text-align: right;">42,043.09</td>
+<td style="text-align: right;" class="ai-chg-pos">+1.92%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+</tbody>
+</table></div>
+<h3>台股核心指標與台幣匯率</h3>
+<div class="ai-scroll-hint">↔ 左右滑動查看完整報價</div><div class="ai-table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">代號</th>
+<th style="text-align: left;">名稱</th>
+<th style="text-align: right;">收盤價</th>
+<th style="text-align: right;">漲跌幅</th>
+<th style="text-align: right;">量能比(vs 20日均)</th>
+<th style="text-align: left;">交易日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">0050.TW</td>
+<td style="text-align: left;">元大台灣50 (大盤代表)</td>
+<td style="text-align: right;">99.20</td>
+<td style="text-align: right;" class="ai-chg-pos">+1.95%</td>
+<td style="text-align: right;">0.31x</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+<tr>
+<td style="text-align: left;">2330.TW</td>
+<td style="text-align: left;">台積電 (權值核心)</td>
+<td style="text-align: right;">2,315.00</td>
+<td style="text-align: right;" class="ai-chg-pos">+0.22%</td>
+<td style="text-align: right;">0.54x</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+<tr>
+<td style="text-align: left;">TWD=X</td>
+<td style="text-align: left;">美元兌新台幣匯率</td>
+<td style="text-align: right;">32.95</td>
+<td style="text-align: right;" class="ai-chg-pos">+0.14%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: left;">2026-12-03</td>
+</tr>
+</tbody>
+</table></div>
+<h3>台股三大法人買賣超</h3>
+<p><em>今日暫無最新法人統計資料（可能為休市或尚未更新）</em></p>
+</div>
+    </article>
+  </main>
+  <footer class="site-footer">本網站由個人 AI 投研系統自動更新，僅供研究參考，非投資建議。</footer>
+</body>
+</html>

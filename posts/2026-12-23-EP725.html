@@ -62,6 +62,9 @@ html, body {
     padding: 20px 22px;
     border-radius: 14px 14px 0 0;
 }
+.post-hero.briefing-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #0f766e 100%);
+}
 .post-badge {
     display: inline-block;
     background: rgba(255, 255, 255, 0.16);
@@ -93,7 +96,7 @@ html, body {
     color: #f8fafc;
     padding: 22px 20px;
     border-radius: 14px;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
 }
 .index-hero h1 {
     margin: 0 0 6px 0;
@@ -104,6 +107,37 @@ html, body {
     color: #cbd5e1;
     font-size: 14px;
     line-height: 1.6;
+}
+.filter-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 2px;
+}
+.filter-tab {
+    appearance: none;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #334155;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 7px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+}
+.filter-tab:hover {
+    border-color: #2563eb;
+    color: #1d4ed8;
+}
+.filter-tab.active {
+    background: #0f172a;
+    border-color: #0f172a;
+    color: #ffffff;
 }
 .episode-list {
     display: flex;
@@ -125,6 +159,9 @@ html, body {
     border-color: #3b82f6;
     transform: translateY(-1px);
 }
+.episode-card.hidden {
+    display: none;
+}
 .episode-meta {
     display: flex;
     align-items: center;
@@ -137,8 +174,12 @@ html, body {
     background: #eff6ff;
     color: #1d4ed8;
     font-weight: 700;
-    padding: 2px 8px;
+    padding: 2px 9px;
     border-radius: 999px;
+}
+.episode-ep.cat-briefing {
+    background: #ecfdf5;
+    color: #047857;
 }
 .episode-title {
     margin: 0 0 6px 0;
@@ -159,13 +200,83 @@ html, body {
     color: #64748b;
     padding: 16px 12px 32px 12px;
 }
-.ai-stock-card {
+/* Gooaye Stock Cards & Daily Briefing Insight Cards */
+.ai-stock-card,
+.ai-brief-card {
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 12px;
     padding: 14px 16px;
-    margin: 14px 0;
+    margin: 12px 0;
     box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+.ai-brief-card.macro {
+    background: #f8fbff;
+    border-color: #dbeafe;
+    border-left: 4px solid #2563eb;
+}
+.ai-brief-card.risk {
+    background: #fff8f8;
+    border-color: #ffe4e6;
+    border-left: 4px solid #e11d48;
+}
+.ai-brief-card.opp {
+    background: #f4fdf7;
+    border-color: #d1fae5;
+    border-left: 4px solid #059669;
+}
+.ai-brief-card.news {
+    background: #fffdf5;
+    border-color: #fef3c7;
+    border-left: 4px solid #d97706;
+}
+.ai-brief-card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+    line-height: 1.45;
+}
+.ai-brief-card-body {
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: #334155;
+}
+.ai-brief-card-body ul {
+    margin: 6px 0 0 0;
+    padding-left: 18px;
+}
+.ai-brief-card-body li {
+    margin-bottom: 6px;
+}
+.ai-inst-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 12px 0 20px 0;
+}
+.ai-inst-item {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+.ai-inst-name {
+    font-size: 12.5px;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+.ai-inst-val {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #0f172a;
+    font-variant-numeric: tabular-nums;
+}
+.ai-inst-val.pos {
+    color: #047857;
+}
+.ai-inst-val.neg {
+    color: #be123c;
 }
 .ai-stock-head {
     display: flex;
@@ -281,16 +392,30 @@ html, body {
     .episode-card {
         padding: 14px;
     }
-    .ai-stock-card {
+    .ai-stock-card,
+    .ai-brief-card {
         padding: 12px;
-        margin: 12px 0;
+        margin: 10px 0;
     }
-    .ai-stock-title {
-        font-size: 15.5px;
+    .ai-stock-title,
+    .ai-brief-card-title {
+        font-size: 15px;
+    }
+    .ai-stock-block,
+    .ai-brief-card-body {
+        font-size: 14px;
     }
     .ai-stock-block {
-        font-size: 14px;
         padding: 9px 10px;
+    }
+    .ai-inst-grid {
+        gap: 8px;
+    }
+    .ai-inst-item {
+        padding: 9px 10px;
+    }
+    .ai-inst-val {
+        font-size: 14.5px;
     }
 }
 </style>
@@ -298,14 +423,14 @@ html, body {
 <body>
   <header class="site-header">
     <div class="site-header-inner">
-      <a class="site-brand" href="../index.html">🎙️ 股癌筆記 &amp; 台美股線索</a>
-      <a class="site-back" href="../index.html">← 全部集數</a>
+      <a class="site-brand" href="../index.html">📊 AI 投資簡報 &amp; 股癌筆記</a>
+      <a class="site-back" href="../index.html">← 全部文章</a>
     </div>
   </header>
   <main class="site-main">
     <article class="post-card">
       <div class="post-hero">
-        <span class="post-badge">EP725 · 2026-12-23</span>
+        <span class="post-badge">🎙️ EP725 · 2026-12-23</span>
         <h1>[股癌筆記] EP725（2026-12-23）重點摘要與台美股線索推演</h1>
       </div>
       <style>

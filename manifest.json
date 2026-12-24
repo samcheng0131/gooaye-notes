@@ -1,5 +1,20 @@
 [
   {
+    "id": "briefing-2026-12-24",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-24",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-24",
+    "title": "[台美股晨間簡報] 2026-12-24 盤前重點與產業趨勢雷達",
+    "summary": "今日整體風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-24.html"
+  },
+  {
+    "id": "gooaye-EP725",
+    "category": "gooaye",
+    "badge": "EP725",
+    "date": "2026-12-23",
     "episode_num": "EP725",
     "episode_date": "2026-12-23",
     "title": "[股癌筆記] EP725（2026-12-23）重點摘要與台美股線索推演",
@@ -7,10 +22,256 @@
     "file": "posts/2026-12-23-EP725.html"
   },
   {
+    "id": "briefing-2026-12-23",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-23",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-23",
+    "title": "[台美股晨間簡報] 2026-12-23 盤前重點與產業趨勢雷達",
+    "summary": "今日整體風險評估：🔴 高風險",
+    "file": "posts/briefing-2026-12-23.html"
+  },
+  {
+    "id": "briefing-2026-12-22",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-22",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-22",
+    "title": "[台美股晨間簡報] 2026-12-22 盤前重點與產業趨勢雷達",
+    "summary": "風險評級：🔴 高風險",
+    "file": "posts/briefing-2026-12-22.html"
+  },
+  {
+    "id": "briefing-2026-12-21",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-21",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-21",
+    "title": "[台美股晨間簡報] 2026-12-21 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-21.html"
+  },
+  {
+    "id": "briefing-2026-12-20",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-20",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-20",
+    "title": "[台美股晨間簡報] 2026-12-20 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-20.html"
+  },
+  {
+    "id": "gooaye-EP724",
+    "category": "gooaye",
+    "badge": "EP724",
+    "date": "2026-12-19",
     "episode_num": "EP724",
     "episode_date": "2026-12-19",
     "title": "[股癌筆記] EP724（2026-12-19）重點摘要與台美股線索推演",
     "summary": "🟢 偏多（2026年終總結市場為非常好做且多題材發酵的一年，展望未來資金轉向「用鏟子」的基建與應用階段，需留意資安換機潮與各類AI應用的實質落地效益。）",
     "file": "posts/2026-12-19-EP724.html"
+  },
+  {
+    "id": "briefing-2026-12-19",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-19",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-19",
+    "title": "[台美股晨間簡報] 2026-12-19 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-19.html"
+  },
+  {
+    "id": "briefing-2026-12-18",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-18",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-18",
+    "title": "[台美股晨間簡報] 2026-12-18 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-18.html"
+  },
+  {
+    "id": "briefing-2026-12-17",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-17",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-17",
+    "title": "[台美股晨間簡報] 2026-12-17 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估： 🟡 警戒",
+    "file": "posts/briefing-2026-12-17.html"
+  },
+  {
+    "id": "briefing-2026-12-16",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-16",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-16",
+    "title": "[台美股晨間簡報] 2026-12-16 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🔴 高風險",
+    "file": "posts/briefing-2026-12-16.html"
+  },
+  {
+    "id": "briefing-2026-12-15",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-15",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-15",
+    "title": "[台美股晨間簡報] 2026-12-15 盤前重點與產業趨勢雷達",
+    "summary": "今日整體風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-15.html"
+  },
+  {
+    "id": "briefing-2026-12-14",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-14",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-14",
+    "title": "[台美股晨間簡報] 2026-12-14 盤前重點與產業趨勢雷達",
+    "summary": "評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-14.html"
+  },
+  {
+    "id": "briefing-2026-12-11",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-11",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-11",
+    "title": "[台美股晨間簡報] 2026-12-11 盤前重點與產業趨勢雷達",
+    "summary": "今日整體風險評估：🔴 高風險",
+    "file": "posts/briefing-2026-12-11.html"
+  },
+  {
+    "id": "briefing-2026-12-10",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-10",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-10",
+    "title": "[台美股晨間簡報] 2026-12-10 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-10.html"
+  },
+  {
+    "id": "briefing-2026-12-09",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-09",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-09",
+    "title": "[台美股晨間簡報] 2026-12-09 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-09.html"
+  },
+  {
+    "id": "briefing-2026-12-08",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-08",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-08",
+    "title": "[台美股晨間簡報] 2026-12-08 盤前重點與產業趨勢雷達",
+    "summary": "🟡警戒",
+    "file": "posts/briefing-2026-12-08.html"
+  },
+  {
+    "id": "briefing-2026-12-07",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-07",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-07",
+    "title": "[台美股晨間簡報] 2026-12-07 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🔴 高風險",
+    "file": "posts/briefing-2026-12-07.html"
+  },
+  {
+    "id": "briefing-2026-12-06",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-06",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-06",
+    "title": "[台美股晨間簡報] 2026-12-06 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🔴 高風險",
+    "file": "posts/briefing-2026-12-06.html"
+  },
+  {
+    "id": "briefing-2026-12-05",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-05",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-05",
+    "title": "[台美股晨間簡報] 2026-12-05 盤前重點與產業趨勢雷達",
+    "summary": "今日整體風險評估：🔴 高風險",
+    "file": "posts/briefing-2026-12-05.html"
+  },
+  {
+    "id": "briefing-2026-12-04",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-04",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-04",
+    "title": "[台美股晨間簡報] 2026-12-04 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-04.html"
+  },
+  {
+    "id": "briefing-2026-12-03",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-03",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-03",
+    "title": "[台美股晨間簡報] 2026-12-03 盤前重點與產業趨勢雷達",
+    "summary": "今日整體風險評估：🟡警戒",
+    "file": "posts/briefing-2026-12-03.html"
+  },
+  {
+    "id": "briefing-2026-12-02",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-02",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-02",
+    "title": "[台美股晨間簡報] 2026-12-02 盤前重點與產業趨勢雷達",
+    "summary": "整體風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-02.html"
+  },
+  {
+    "id": "briefing-2026-12-01",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-01",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-01",
+    "title": "[台美股晨間簡報] 2026-12-01 盤前重點與產業趨勢雷達",
+    "summary": "今日風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-12-01.html"
+  },
+  {
+    "id": "briefing-2026-11-29",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-11-29",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-11-29",
+    "title": "[台美股晨間簡報] 2026-11-29 盤前重點與產業趨勢雷達",
+    "summary": "整體風險評估：🟡 警戒",
+    "file": "posts/briefing-2026-11-29.html"
   }
 ]
