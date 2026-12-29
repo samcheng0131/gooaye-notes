@@ -1,5 +1,16 @@
 [
   {
+    "id": "briefing-2026-12-30",
+    "category": "briefing",
+    "badge": "晨間簡報",
+    "date": "2026-12-30",
+    "episode_num": "晨間簡報",
+    "episode_date": "2026-12-30",
+    "title": "[台美股晨間簡報] 2026-12-30 盤前重點與產業趨勢雷達",
+    "summary": "風險評估燈號：🔴 高風險",
+    "file": "posts/briefing-2026-12-30.html"
+  },
+  {
     "id": "briefing-2026-12-29",
     "category": "briefing",
     "badge": "晨間簡報",
